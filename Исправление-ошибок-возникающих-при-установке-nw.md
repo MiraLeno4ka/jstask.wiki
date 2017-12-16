@@ -19,5 +19,19 @@ gyp ERR! stack Error: Can't find Python executable "C:\Python37\python.EXE", you
 C:\Users\lena\nightwatch>echo %PYTHON%
 %PYTHON%
 ```
-%PYTHON% - windows возвращает саму переменную = ее нет
+%PYTHON% - windows возвращает саму переменную = ее нет, 
+узнаем где лежит программа python:
+```
+C:\Users\lena\nightwatch>where.exe python
+```
+возвраает метонахождения:
+```
+C:\Python37\python.exe
+``` 
+проверяем установилась ли переменная: **открываем новую консоль** и:
+```
+C:\Users\lena>echo %PYTHON%
+C:\Python37\python.exe
+``` 
+УСПЕХ!
 
