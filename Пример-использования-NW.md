@@ -90,7 +90,7 @@ odules\nightwatch\node_modules\q\q.js:796:13)
 ```
 это провал!
 
-проверяем работу selenium
+запускаем selenium-server
 ```
  java -jar selenium-server-standalone-3.8.1.jar
 ```
