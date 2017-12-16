@@ -10,3 +10,14 @@ choco install python --pre
 ```
 exit()
 ```
+теперь после запуска возникает ошибка:
+```
+gyp ERR! stack Error: Can't find Python executable "C:\Python37\python.EXE", you can set the PYTHON env variable.
+``` 
+=> npm install ищет python по этому пути C:\Python37\python.EXE, но не находит, нужно положить в переменную окружения (environment variable) PYTHON верный путь к Python. В начале посмотрим что лежит в переменной PYTHON сейчас, для этого набираем:
+```
+C:\Users\lena\nightwatch>echo %PYTHON%
+%PYTHON%
+```
+%PYTHON% - windows возвращает саму переменную = ее нет
+
