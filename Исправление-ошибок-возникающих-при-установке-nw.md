@@ -24,14 +24,71 @@ C:\Users\lena\nightwatch>echo %PYTHON%
 ```
 C:\Users\lena\nightwatch>where.exe python
 ```
-возвраает метонахождения:
+возвращает метонахождения:
 ```
 C:\Python37\python.exe
 ``` 
+и устанавливаем:
+```
+setx PYTHON "C:\Python37\python.exe"
+```
 проверяем установилась ли переменная: **открываем новую консоль** и:
 ```
 C:\Users\lena>echo %PYTHON%
 C:\Python37\python.exe
 ``` 
-УСПЕХ!
+при npm install осталась та же ошибка, наверно, нужен Python 2.7
+установили Python 2.7 с помощью команды 
+```
+choco install python --version 2.7.2
+```
+но при вызове команды вызывается другая версия (3), заходим в папку, где установлена версия 2.7,
+```
+cd C:\PYTHON27
+```
+печатаем что в ней есть
+```
+dir
+```
+понимаем, что полный путь к версии 2.7 
+```
+C:\PYTHON27\python.exe
+``` 
+вносим его в переменную окружения python:
+```
+setx PYTHON "C:\Python27\python.exe"
+```
+больше ошибок с Pythonom нет, теперь другие ошибки...
+```
+C:\Users\lena\nightwatch\node_modules\node-expat\build\deps\libexpat\expat.vcxp
+roj(20,3): error MSB4019: импортированный проект "C:\Microsoft.Cpp.Default.prop
+s" не обнаружен. Проверьте путь в объявлении <Import> и наличие файла на диске.
+gyp ERR! build error
+gyp ERR! stack Error: `C:\Windows\Microsoft.NET\Framework\v4.0.30319\msbuild.exe
+` failed with exit code: 1
+gyp ERR! stack     at ChildProcess.onExit (C:\Program Files\nodejs\node_modules\
+npm\node_modules\node-gyp\lib\build.js:258:23)
+gyp ERR! stack     at emitTwo (events.js:126:13)
+gyp ERR! stack     at ChildProcess.emit (events.js:214:7)
+gyp ERR! stack     at Process.ChildProcess._handle.onexit (internal/child_proces
+s.js:198:12)
+gyp ERR! System Windows_NT 6.2.9200
+gyp ERR! command "C:\\Program Files\\nodejs\\node.exe" "C:\\Program Files\\nodej
+s\\node_modules\\npm\\node_modules\\node-gyp\\bin\\node-gyp.js" "rebuild"
+gyp ERR! cwd C:\Users\lena\nightwatch\node_modules\node-expat
+gyp ERR! node -v v8.9.3
+gyp ERR! node-gyp -v v3.6.2
+gyp ERR! not ok
+npm ERR! code ELIFECYCLE
+npm ERR! errno 1
+npm ERR! node-expat@2.3.16 install: `node-gyp rebuild`
+npm ERR! Exit status 1
+npm ERR!
+npm ERR! Failed at the node-expat@2.3.16 install script.
+npm ERR! This is probably not a problem with npm. There is likely additional log
+ging output above.
 
+npm ERR! A complete log of this run can be found in:
+npm ERR!     C:\Users\lena\AppData\Roaming\npm-cache\_logs\2017-12-16T19_51_40_4
+31Z-debug.log
+```
