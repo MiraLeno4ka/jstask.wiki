@@ -146,3 +146,25 @@ odules\nightwatch\node_modules\q\q.js:796:13)
   }
 }
 ```
+запускаем тесты еще раз
+```
+C:\Users\lena\example>nightwatch -t test.js
+
+[Test] Test Suite
+=====================
+
+Running:  Demo test Google
+
+Error retrieving a new session from the selenium server
+
+Connection refused! Is selenium server started?
+{ value:
+   { message: 'Unable to create new service: GeckoDriverService\nBuild info: ver
+sion: \'3.8.1\', revision: \'6e95a6684b\', time: \'2017-12-01T19:05:32.194Z\'\nS
+ystem info: host: \'YPA\', ip: \'192.168.48.1\', os.name: \'Windows 8\', os.arch
+: \'x86\', os.version: \'6.2\', java.version: \'1.8.0_151\'\nDriver info: driver
+.version: unknown',
+     error: 'session not created' },
+  status: 33 }
+```
+уже лучше
