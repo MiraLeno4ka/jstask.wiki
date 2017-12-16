@@ -168,3 +168,8 @@ ystem info: host: \'YPA\', ip: \'192.168.48.1\', os.name: \'Windows 8\', os.arch
   status: 33 }
 ```
 уже лучше
+эта ошибка 
+```
+Connection refused! Is selenium server started?
+```
+означает, что на порте 4444 selenium-server не слушает, будем разбираться, кажется, мы неправильно запустили selenium-server.
