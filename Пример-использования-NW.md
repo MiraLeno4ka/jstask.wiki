@@ -173,3 +173,9 @@ ystem info: host: \'YPA\', ip: \'192.168.48.1\', os.name: \'Windows 8\', os.arch
 Connection refused! Is selenium server started?
 ```
 означает, что на порте 4444 selenium-server не слушает, будем разбираться, кажется, мы неправильно запустили selenium-server.
+проверим кто-нибдьзанял порт 4444
+```
+$ netstat -na | find 4444
+find: ‘4444’: No such file or directory
+```
+это значит порт свободен, значит селениум-сервер не запустился
