@@ -1,0 +1,1 @@
+в командной строке choco install git.install
