@@ -92,3 +92,9 @@ npm ERR! A complete log of this run can be found in:
 npm ERR!     C:\Users\lena\AppData\Roaming\npm-cache\_logs\2017-12-16T19_51_40_4
 31Z-debug.log
 ```
+попробуем установить (по-другому)[https://github.com/nightwatchjs/nightwatch/wiki/Windows-Quick-Start]
+```
+Under C:\dev create a new folder called nightwatch.
+Got to Start > Run > and type 'cmd' to get a console window.
+Type npm install nightwatch and note the location and structure of the install.
+```
