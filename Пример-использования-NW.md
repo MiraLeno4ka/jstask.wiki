@@ -94,7 +94,7 @@ odules\nightwatch\node_modules\q\q.js:796:13)
 ```
  java -jar selenium-server-standalone-3.8.1.jar
 ```
-добавляем в папку example файл конфигурации nightwatch.json
+добавляем в папку example файл конфигурации nightwatch.json (чтобы nw знал к какому порту обращаться для взаимодействия с сервером selenium-server-standalone, сервер выполняет команды переданные nw, например, открыть браузер, кликнуть по картинке и тп, в файле конфигурации указано еще много доп информации)
 ```
 {
   "src_folders" : ["tests"],
