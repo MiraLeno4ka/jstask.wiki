@@ -108,3 +108,25 @@ C:\>cd dev
 
 C:\dev>
 ```
+В итоге установили вот так:
+```
+C:\dev\nightwatch>npm install nightwatch -g
+C:\Users\lena\AppData\Roaming\npm\nightwatch -> C:\Users\lena\AppData\Roaming\np
+m\node_modules\nightwatch\bin\nightwatch
++ nightwatch@0.9.19
+added 111 packages in 7.271s
+```
+проверяем, что он установлен
+```
+C:\dev\nightwatch>nightwatch
+
+There was an error while starting the test runner:
+
+Error: Cannot read source folder: C:\dev\nightwatch\examples\tests
+    at C:\Users\lena\AppData\Roaming\npm\node_modules\nightwatch\lib\runner\run.
+js:203:21
+    at C:\Users\lena\AppData\Roaming\npm\node_modules\nightwatch\lib\runner\walk
+.js:97:18
+    at FSReqWrap.oncomplete (fs.js:152:21)
+```
+ЭТО УСПЕХ!
