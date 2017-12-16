@@ -108,7 +108,7 @@ C:\>cd dev
 
 C:\dev>
 ```
-В итоге установили вот так:
+В итоге установили [вот так](http://doc.artofweb.ru/doc/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0_%D0%B8_%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_NightWatchjs):
 ```
 C:\dev\nightwatch>npm install nightwatch -g
 C:\Users\lena\AppData\Roaming\npm\nightwatch -> C:\Users\lena\AppData\Roaming\np
