@@ -257,3 +257,9 @@ C:\Users\lena\webdrivers>dir
                1 файлов      5 890 697 байт
                2 папок  58 582 437 888 байт свободно
 ```
+так мы добавили папку C:\Users\lena\webdrivers в path
+```
+C:\Users\lena\webdrivers>setx path "%path%;C:\Users\lena\webdrivers"
+
+Успех. Указанное значение сохранено.
+```
