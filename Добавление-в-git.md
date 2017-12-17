@@ -67,3 +67,13 @@ nothing added to commit but untracked files present (use "git add" to track)
 ```
 теперь загрузим наш репозиторий на сайт github, для этого создаем репозиторий [на сайте](https://github.com/new) через браузер. 
 [создали](https://github.com/MiraLeno4ka/nightwatch-example)
+свяжем локальный репозиторий с тем, что мы создали на github:
+```
+C:\Users\lena\example>git remote add origin https://github.com/MiraLeno4ka/night
+watch-example.git
+``` 
+если она ничего не возвращает - все хорошо) 
+отправим локальные commitы на удаленный репозиторий github
+```
+git push -u origin master
+```
