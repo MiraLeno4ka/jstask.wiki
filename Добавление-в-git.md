@@ -65,4 +65,5 @@ Untracked files:
 
 nothing added to commit but untracked files present (use "git add" to track)
 ```
-теперь загрузим наш репозиторий на сайт github, для этого создаем репозиторий [на сайте](https://github.com/new) через браузер 
+теперь загрузим наш репозиторий на сайт github, для этого создаем репозиторий [на сайте](https://github.com/new) через браузер. 
+[создали](https://github.com/MiraLeno4ka/nightwatch-example)
