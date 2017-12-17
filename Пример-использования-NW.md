@@ -195,3 +195,9 @@ C:\Users\lena>cd selenium-server
 C:\Users\lena\selenium-server>java -jar selenium-server-standalone-3.8.1.jar
 10:47:22.123 INFO - Selenium build info: version: '3.8.1', revision: '6e95a6684b
 ```
+сервер запустился
+```
+...
+2017-12-17 10:47:23.004:INFO:osjs.Server:main: Started @1278ms
+10:47:23.005 INFO - Selenium Server is up and running
+```
