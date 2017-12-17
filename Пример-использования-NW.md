@@ -210,4 +210,15 @@ C:\Users\lena\selenium-server>java -jar selenium-server-standalone-3.8.1.jar
 10:47:23.005 INFO - Selenium Server is up and running
 ```
 селениум-сервер не завершает свою работу, это означает, что сервер работает в постоянном режиме, прослушивает порт и ждет команд и будет работать до закрытия cmd.
-открываем новую cmd запускаем тесты
+открываем новую cmd запускаем тесты, та же ошибка
+```
+Error retrieving a new session from the selenium server
+
+Connection refused! Is selenium server started?
+{ value:
+   { message: 'Unable to create new service: GeckoDriverService\nBuild info: version: \'3.8.1\', revision: \'6e95a6684b\', time: \'2017-12-01T19:05:32.194Z\'\nSystem info: host: \'YPA\', ip: \'192.168.48.1\', os.name: \'Windows 8\', os.arch: \'x86\', os.version: \'6.2\', java.version: \'1.8.0_151\'\nDriver info: driver.version: unknown',
+     error: 'session not created' },
+  status: 33 }
+```
+
+Скачаем web-driver для firefox (веб-драйвер - это такая программа, с помощью которой селиниум-сервер управляет конкретным браузером, для хром свой веб-драйвер, для firefox - свой)
