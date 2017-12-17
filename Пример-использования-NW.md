@@ -186,3 +186,12 @@ $ netstat -na | findstr 4444
 $ netstat -na | findstr 4444
 ```
 ничего не выводит, значит порт свободен
+
+запускаем сервер 
+```
+
+C:\Users\lena>cd selenium-server
+
+C:\Users\lena\selenium-server>java -jar selenium-server-standalone-3.8.1.jar
+10:47:22.123 INFO - Selenium build info: version: '3.8.1', revision: '6e95a6684b
+```
