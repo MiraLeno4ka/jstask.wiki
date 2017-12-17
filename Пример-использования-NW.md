@@ -330,4 +330,4 @@ FAILED:  1 assertions failed and 3 passed (8.311s)
        at _combinedTickCallback (internal/process/next_tick.js:131:7)
 ```
 тест запустился, браузер firefox открывался, но сами тесты failed.
-перед тем, как менять код 
+перед тем, как менять код теста, добавим его в репозиторий git.
