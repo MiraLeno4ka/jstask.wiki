@@ -85,3 +85,22 @@ To https://github.com/MiraLeno4ka/nightwatch-example.git
  * [new branch]      master -> master
 Branch 'master' set up to track remote branch 'master' from 'origin'.
 ```
+проверяем статус локального репозитория 
+```
+C:\Users\lena\example>git status
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+        nightwatch
+        reports/
+
+nothing added to commit but untracked files present (use "git add" to track)
+```
+эта строчка
+```
+Your branch is up to date with 'origin/master'.
+``` 
+означает что локальный репозиторий синхронизирован с удаленным.
