@@ -329,4 +329,5 @@ FAILED:  1 assertions failed and 3 passed (8.311s)
        at Object.Demo test Google (C:\Users\lena\example\test.js:9:8)
        at _combinedTickCallback (internal/process/next_tick.js:131:7)
 ```
-тест запустился, браузер firefox открывался, но сами тесты failed
+тест запустился, браузер firefox открывался, но сами тесты failed.
+перед тем, как менять код 
