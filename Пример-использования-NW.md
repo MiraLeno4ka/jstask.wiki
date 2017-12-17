@@ -263,3 +263,24 @@ C:\Users\lena\webdrivers>setx path "%path%;C:\Users\lena\webdrivers"
 
 Успех. Указанное значение сохранено.
 ```
+проверяем есть ли эта папка в path
+```
+C:\Users\lena>echo %PATH%
+C:\Python37\Scripts\;C:\Python37\;C:\Program Files (x86)\Common Files\Intel\Shar
+ed Libraries\redist\intel64\compiler;C:\ProgramData\Oracle\Java\javapath;C:\Wind
+ows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowe
+rShell\v1.0\;C:\Program Files (x86)\Microsoft SQL Server\110\Tools\Binn\Manageme
+ntStudio\;C:\Program Files (x86)\Microsoft SQL Server\110\Tools\Binn\;C:\Program
+ Files\Microsoft SQL Server\110\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL
+ Server\110\DTS\Binn\;C:\Program Files (x86)\Skype\Phone\;C:\Program Files\nodej
+s\;C:\ProgramData\chocolatey\bin;C:\Program Files\Git\cmd;C:\Python37\Scripts\;C
+:\Python37\;C:\Program Files (x86)\Common Files\Intel\Shared Libraries\redist\in
+tel64\compiler;C:\ProgramData\Oracle\Java\javapath;C:\Windows\system32;C:\Window
+s;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Progra
+m Files (x86)\Microsoft SQL Server\110\Tools\Binn\ManagementStudio\;C:\Program F
+iles (x86)\Microsoft SQL Server\110\Tools\Binn\;C:\Program Files\Microsoft SQL S
+erver\110\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL Server\110\DTS\Binn\;
+C:\Program Files (x86)\Skype\Phone\;C:\Program Files\nodejs\;C:\ProgramData\choc
+olatey\bin;C:\Program Files\Git\cmd;C:\Users\lena\AppData\Local\Programs\Git\cmd
+;C:\Users\lena\AppData\Roaming\npm;C:\Users\lena\webdrivers
+```
