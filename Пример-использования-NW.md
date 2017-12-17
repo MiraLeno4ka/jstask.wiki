@@ -284,4 +284,18 @@ C:\Program Files (x86)\Skype\Phone\;C:\Program Files\nodejs\;C:\ProgramData\choc
 olatey\bin;C:\Program Files\Git\cmd;C:\Users\lena\AppData\Local\Programs\Git\cmd
 ;C:\Users\lena\AppData\Roaming\npm;C:\Users\lena\webdrivers
 ```
-остановим наш селениум-сервер ctrl+c, запускаем в новом окне, чтобы он увидел обновленный path с gechodriver, т.к. в предыдущем окне в path веб-драйвер не появляется. Path администратора не обновился, поэтому делаем setx для администратора, и в новом окне проверяем, что у админа установлен правильный path и запускаем селениум-сервер еще раз.
+остановим наш селениум-сервер ctrl+c, запускаем в новом окне, чтобы он увидел обновленный path с gechodriver, т.к. в предыдущем окне в path веб-драйвер не появляется. 
+Path администратора не обновился, поэтому делаем setx для администратора, и в новом окне проверяем, что у админа установлен правильный path 
+```
+C:\Windows\system32>echo %PATH%
+C:\Python37\Scripts\;C:\Python37\;C:\Program Files (x86)\Common Files\Intel\Shar
+ed Libraries\redist\intel64\compiler;C:\ProgramData\Oracle\Java\javapath;C:\Wind
+ows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowe
+rShell\v1.0\;C:\Program Files (x86)\Microsoft SQL Server\110\Tools\Binn\Manageme
+ntStudio\;C:\Program Files (x86)\Microsoft SQL Server\110\Tools\Binn\;C:\Program
+ Files\Microsoft SQL Server\110\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL
+ Server\110\DTS\Binn\;C:\Program Files (x86)\Skype\Phone\;C:\Program Files\nodej
+s\;C:\ProgramData\chocolatey\bin;C:\Program Files\Git\cmd;C:\Python27;C:\Users\l
+ena\webdrivers
+```
+и запускаем селениум-сервер еще раз.
