@@ -75,5 +75,13 @@ watch-example.git
 если она ничего не возвращает - все хорошо) 
 отправим локальные commitы на удаленный репозиторий github
 ```
-git push -u origin master
+C:\Users\lena\example>git push -u origin master
+Counting objects: 4, done.
+Delta compression using up to 4 threads.
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 896 bytes | 896.00 KiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0)
+To https://github.com/MiraLeno4ka/nightwatch-example.git
+ * [new branch]      master -> master
+Branch 'master' set up to track remote branch 'master' from 'origin'.
 ```
