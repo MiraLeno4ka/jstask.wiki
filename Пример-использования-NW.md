@@ -39,7 +39,15 @@ module.exports = {
   }
 };
 ```
-запускаем тест
+запускаем тест в папке 
+```
+C:\Users\lena\example
+```
+команда запуска теста:
+```
+nightwatch -t test.js
+```
+выводит:
 ```
 C:\Users\lena\example>nightwatch -t test.js
 Error: ENOENT: no such file or directory, scandir 'C:\Users\lena\example\example
