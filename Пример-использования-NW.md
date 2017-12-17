@@ -221,4 +221,39 @@ Connection refused! Is selenium server started?
   status: 33 }
 ```
 
-Скачаем web-driver для firefox (веб-драйвер - это такая программа, с помощью которой селиниум-сервер управляет конкретным браузером, для хром свой веб-драйвер, для firefox - свой)
+Скачаем [отсюда](https://github.com/mozilla/geckodriver/releases) web-driver для firefox [windows 64-bit](https://github.com/mozilla/geckodriver/releases/download/v0.19.1/geckodriver-v0.19.1-win64.zip) (веб-драйвер - это такая программа, с помощью которой селиниум-сервер управляет конкретным браузером, для хром свой веб-драйвер, для firefox - свой)
+Распаковываем архив, устанавливаем веб-драйвер
+```
+C:\Users\lena\example>echo %PATH%
+C:\Python37\Scripts\;C:\Python37\;C:\Program Files (x86)\Common Files\Intel\Shar
+ed Libraries\redist\intel64\compiler;C:\ProgramData\Oracle\Java\javapath;C:\Wind
+ows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowe
+rShell\v1.0\;C:\Program Files (x86)\Microsoft SQL Server\110\Tools\Binn\Manageme
+ntStudio\;C:\Program Files (x86)\Microsoft SQL Server\110\Tools\Binn\;C:\Program
+ Files\Microsoft SQL Server\110\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL
+ Server\110\DTS\Binn\;C:\Program Files (x86)\Skype\Phone\;C:\Program Files\nodej
+s\;C:\ProgramData\chocolatey\bin;C:\Program Files\Git\cmd;C:\Users\lena\AppData\
+Local\Programs\Git\cmd;C:\Users\lena\AppData\Roaming\npm
+
+C:\Users\lena\example>cd ..
+
+C:\Users\lena>md webdrivers
+
+C:\Users\lena>cd webdrivers
+
+C:\Users\lena\webdrivers>copy C:\Users\lena\Downloads\geckodriver-v0.19.1-win64\
+geckodriver.exe .
+Скопировано файлов:         1.
+
+C:\Users\lena\webdrivers>dir
+ Том в устройстве C не имеет метки.
+ Серийный номер тома: 6C81-6880
+
+ Содержимое папки C:\Users\lena\webdrivers
+
+17.12.2017  11:25    <DIR>          .
+17.12.2017  11:25    <DIR>          ..
+17.12.2017  11:17         5 890 697 geckodriver.exe
+               1 файлов      5 890 697 байт
+               2 папок  58 582 437 888 байт свободно
+```
