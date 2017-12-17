@@ -45,4 +45,23 @@ Untracked files:
         nightwatch
         reports/
 ```
-файлы (nightwatch.json, test.js) добавлены
+файлы (nightwatch.json, test.js) добавлены, загружаем их
+```
+C:\Users\lena\example>git commit -m "3 tests passed 1 failed"
+[master (root-commit) 35545b9] 3 tests passed 1 failed
+ 2 files changed, 65 insertions(+)
+ create mode 100644 nightwatch.json
+ create mode 100644 test.js
+``` 
+и проверяем загрузку
+```
+C:\Users\lena\example>git status
+On branch master
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+        nightwatch
+        reports/
+
+nothing added to commit but untracked files present (use "git add" to track)
+```
