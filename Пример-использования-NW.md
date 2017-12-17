@@ -284,3 +284,4 @@ C:\Program Files (x86)\Skype\Phone\;C:\Program Files\nodejs\;C:\ProgramData\choc
 olatey\bin;C:\Program Files\Git\cmd;C:\Users\lena\AppData\Local\Programs\Git\cmd
 ;C:\Users\lena\AppData\Roaming\npm;C:\Users\lena\webdrivers
 ```
+остановим наш селениум-сервер ctrl+c, запускаем в новом окне, чтобы он увидел обновленный path с gechodriver, т.к. в предыдущем окне в path веб-драйвер не появляется. Path администратора не обновился, поэтому делаем setx для администратора, и в новом окне проверяем, что у админа установлен правильный path и запускаем селениум-сервер еще раз.
