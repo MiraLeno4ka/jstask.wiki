@@ -201,3 +201,5 @@ C:\Users\lena\selenium-server>java -jar selenium-server-standalone-3.8.1.jar
 2017-12-17 10:47:23.004:INFO:osjs.Server:main: Started @1278ms
 10:47:23.005 INFO - Selenium Server is up and running
 ```
+селениум-сервер не завершает свою работу, это означает, что сервер работает в постоянном режиме, прослушивает порт и ждет команд и будет работать до закрытия cmd.
+открываем новую cmd запускаем тесты
