@@ -45,7 +45,7 @@ Untracked files:
         nightwatch
         reports/
 ```
-файлы (nightwatch.json, test.js) добавлены, загружаем их
+файлы (nightwatch.json, test.js) добавлены, делаем commit(точку сохранения)
 ```
 C:\Users\lena\example>git commit -m "3 tests passed 1 failed"
 [master (root-commit) 35545b9] 3 tests passed 1 failed
@@ -53,7 +53,7 @@ C:\Users\lena\example>git commit -m "3 tests passed 1 failed"
  create mode 100644 nightwatch.json
  create mode 100644 test.js
 ``` 
-и проверяем загрузку
+и проверяем
 ```
 C:\Users\lena\example>git status
 On branch master
