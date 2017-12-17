@@ -298,4 +298,35 @@ ntStudio\;C:\Program Files (x86)\Microsoft SQL Server\110\Tools\Binn\;C:\Program
 s\;C:\ProgramData\chocolatey\bin;C:\Program Files\Git\cmd;C:\Python27;C:\Users\l
 ena\webdrivers
 ```
-и запускаем селениум-сервер еще раз.
+и запускаем селениум-сервер еще раз, запускаем тесты
+```
+C:\Users\lena\example>nightwatch -t test.js
+
+[Test] Test Suite
+=====================
+
+Running:  Demo test Google
+ √ Element <body> was visible after 65 milliseconds.
+ √ Testing if the page title equals "Google".
+ √ Testing if element <input[type=text]> is visible.
+ ? Timed out while waiting for element <button[name=btnG]> to be visible for 100
+0 milliseconds.  - expected "visible" but got: "not visible"
+    at Object.Demo test Google (C:\Users\lena\example\test.js:9:8)
+    at _combinedTickCallback (internal/process/next_tick.js:131:7)
+
+
+FAILED:  1 assertions failed and 3 passed (8.311s)
+
+ _________________________________________________
+
+ TEST FAILURE:  1 assertions failed, 3 passed. (8.421s)
+
+ ? test
+
+   - Demo test Google (8.311s)
+   Timed out while waiting for element <button[name=btnG]> to be visible for 100
+0 milliseconds.  - expected "visible" but got: "not visible"
+       at Object.Demo test Google (C:\Users\lena\example\test.js:9:8)
+       at _combinedTickCallback (internal/process/next_tick.js:131:7)
+```
+тест запустился, браузер firefox открывался, но сами тесты failed
