@@ -2,16 +2,13 @@ nightwatch был установлен успешно, но не запуска�
 ```
 'nightwatch' is not recognized as an internal or external command, operable program or batch file.
 ```
-npm install выдавал следующее:
+npm install nightwatch -g выдавал следующее:
 ```
-npm WARN saveError ENOENT: no such file or directory, open 'C:\Users\elena.efremova.DIR\package.json'
-npm WARN enoent ENOENT: no such file or directory, open 'C:\Users\elena.efremova.DIR\package.json'
-npm WARN elena.efremova.DIR No description
-npm WARN elena.efremova.DIR No repository field.
-npm WARN elena.efremova.DIR No README data
-npm WARN elena.efremova.DIR No license field.
+C:\Users\elena.efremova.DIR\AppData\Roaming\npm\nightwatch -> C:\Users\elena.efremova.DIR\AppData\Roaming\npm\node_modules\nightwatch\bin\nightwatch
++ nightwatch@0.9.19
+updated 1 package in 7.727s
 ```
-отсюда мы делаем вывод, что папка не добавлена в path, поэтому добавляем ее
+но раз команда nightwatch не работает, то [отсюда](https://stackoverflow.com/questions/9587665/nodejs-cannot-find-installed-module-on-windows/9588052#9588052) мы делаем вывод, что папка не добавлена в path, поэтому добавляем ее
 ``` 
 $ setx path "%path%;C:\Users\elena.efremova.DIR\AppData\Roaming\npm
 ```
