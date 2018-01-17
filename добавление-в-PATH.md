@@ -12,3 +12,4 @@ updated 1 package in 7.727s
 ``` 
 $ setx path "%path%;C:\Users\elena.efremova.DIR\AppData\Roaming\npm
 ```
+не забыть добавить в PATH папку с драйверами! и перезапустить сервер
