@@ -23,7 +23,7 @@ $ md tests
 $ cd tests  
 $ echo 1 >> test.js
 ```
-copy text from this [site](http://nightwatchjs.org/) in this file 
+copy text from this [site](http://nightwatchjs.org/) in **test.js**
 ```
 module.exports = {
   'Demo test Google' : function (client) {
