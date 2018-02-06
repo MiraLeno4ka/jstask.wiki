@@ -10,13 +10,7 @@ $ choco install git.install
 ```
 $ npm install npm -g
 ```
-* Install Nightwatch in new folder  
-
-create folder
-```
-$ md nightwatch
-```
-install Nightwatch in this folder
+* Install Nightwatch 
 ```
 $ npm install nightwatch -g
 ```
