@@ -96,9 +96,9 @@ create in **tests** folder configuration-file ```nightwatch.json```
 ``` 
 * Create new folder **webdrivers**  
 Download [web-driver](https://github.com/mozilla/geckodriver/releases) for firefox  
-Copy webdriver in folder
+Copy webdriver in folder **webdrivers**
 ```
-$ C:\path\to\downloaded\geckodriver.exe
+$ copy C:\path\to\downloaded\geckodriver.exe
 ```  
 Add folder to the PATH like administrator
 ```
